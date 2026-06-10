@@ -1,0 +1,16 @@
+glucose,haemoglobin,cholesterol,risk
+85,14,180,Healthy
+90,15,190,Healthy
+95,13,170,Healthy
+150,14,210,Diabetes Risk
+170,13,220,Diabetes Risk
+180,12,250,Diabetes Risk
+100,10,180,Anemia Risk
+90,9,170,Anemia Risk
+110,11,190,Anemia Risk
+100,14,260,Heart Disease Risk
+120,15,280,Heart Disease Risk
+130,13,300,Heart Disease Risk
+160,11,270,High Risk
+180,10,300,High Risk
+200,9,320,High Risk
